@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "stationModel": "/models/station.glb",
+  "fallbackMode": "procedural",
+  "components": [
+    "STATION_BASE",
+    "SOLAR_ARRAY_01",
+    "SOLAR_CANOPY_01",
+    "BATTERY_BESS_01",
+    "INVERTER_01",
+    "GRID_TRANSFORMER_01",
+    "CHARGER_DC_01",
+    "CHARGER_DC_02",
+    "CHARGER_AC_01",
+    "CHARGER_AC_02",
+    "PARKING_BAY_01",
+    "PARKING_BAY_02",
+    "PARKING_BAY_03",
+    "PARKING_BAY_04",
+    "CONTROL_ROOM",
+    "ENTRANCE_GATE",
+    "EXIT_GATE",
+    "WAITING_AREA",
+    "SUN_CHARGE_SIGN"
+  ]
+}

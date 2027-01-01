@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: sun-charge
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: node dist/server/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: STATION_LAT
+        value: "12.9716"
+      - key: STATION_LON
+        value: "77.5946"
+      - key: STATION_TIMEZONE
+        value: Asia/Kolkata

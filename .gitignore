@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Build & Dist
+dist/
+build/
+client/dist/
+
+# Logs & Temp
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+tmp/
+
+# Local Database & Persistence
+server/data/local-db.json
+*.sqlite
+*.db
+
+# Python & Blender
+__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+assets/blender/__pycache__/
+
+# Test Outputs
+coverage/
+playwright-report/
+test-results/
